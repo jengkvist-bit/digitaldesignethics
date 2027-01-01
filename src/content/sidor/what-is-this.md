@@ -1,11 +1,23 @@
 ---
-sidtitel: "What is digital design ethics? How to use the 10 principles"
-beskrivning: "Why digital design needs ethics, how to use the 10 principles in your team and projects, and how they build on the UN Declaration of Human Rights."
+sidtitel: "What is ethics in digital design? How to use the 10 principles"
+beskrivning: "What ethics in digital design means, how to use the 10 ethical design principles in your team, and how they build on the UN Declaration of Human Rights."
 ---
 
 # This is a tool for applying universal ethics to digital design
 
 This is the what’s, how’s and why’s for this tool. If you are in a hurry and just need the tools for a more humanistic digital reality - just incorporate [these 10 principles](/) in your next design project. They stem from the UN's declaration of human rights, and should be valid for every society.
+
+## What is ethics in digital design?
+
+Ethics in digital design means taking responsibility for how digital products and services affect the people who use them, and the people around them. Are people treated with dignity? Do they have a real choice? Is their privacy protected?
+
+These questions come up in everyday design decisions: what information a form asks for, how easy it is to leave a service, who gets left out, and when an app should stay quiet.
+
+## What are ethical design principles?
+
+Ethical design principles are shared guidelines that help a team make those decisions. They turn values into something you can design for, test and discuss.
+
+The 10 principles here are [Freedom](/principles/freedom), [Protection](/principles/protection), [Legality](/principles/legality), [Choice](/principles/choice), [Privacy](/principles/privacy), [Expression](/principles/expression), [Information](/principles/information), [Inclusion](/principles/inclusion), [Influence](/principles/influence) and [Peace of mind](/principles/peace-of-mind). Each one is written as two user stories: what the user needs, and what the designer should do about it. That way they fit in the same backlog as the rest of your requirements.
 
 ## Why do we need this?
 
