@@ -1,6 +1,6 @@
 ---
 sidtitel: "What is ethics in digital design? How to use the 10 principles"
-beskrivning: "What ethics in digital design means, how to use the 10 ethical design principles in your team, and how they build on the UN Declaration of Human Rights."
+beskrivning: "Ethics in digital design is taking a stand for the people who have to live with what we build. Put these 10 ethical design principles to work."
 ---
 
 # This is a tool for applying universal ethics to digital design
@@ -9,15 +9,15 @@ This is the what’s, how’s and why’s for this tool. If you are in a hurry a
 
 ## What is ethics in digital design?
 
-Ethics in digital design means taking responsibility for how digital products and services affect the people who use them, and the people around them. Are people treated with dignity? Do they have a real choice? Is their privacy protected?
+Ethics in digital design is taking a stand for the people who have to live with what we build. Every form, every default setting and every notification does something to someone. We are responsible for what.
 
-These questions come up in everyday design decisions: what information a form asks for, how easy it is to leave a service, who gets left out, and when an app should stay quiet.
+So ask the uncomfortable questions. Who gets left out? Who is being watched without knowing it? Who wants to leave, and can't find the door? If nobody else in the room is asking, be the one who does.
 
 ## What are ethical design principles?
 
-Ethical design principles are shared guidelines that help a team make those decisions. They turn values into something you can design for, test and discuss.
+Ethical design principles are promises to the people on the other side of the screen. They only count if they hold when the deadline is close and the numbers look good.
 
-The 10 principles here are [Freedom](/principles/freedom), [Protection](/principles/protection), [Legality](/principles/legality), [Choice](/principles/choice), [Privacy](/principles/privacy), [Expression](/principles/expression), [Information](/principles/information), [Inclusion](/principles/inclusion), [Influence](/principles/influence) and [Peace of mind](/principles/peace-of-mind). Each one is written as two user stories: what the user needs, and what the designer should do about it. That way they fit in the same backlog as the rest of your requirements.
+Ours are [Freedom](/principles/freedom), [Protection](/principles/protection), [Legality](/principles/legality), [Choice](/principles/choice), [Privacy](/principles/privacy), [Expression](/principles/expression), [Information](/principles/information), [Inclusion](/principles/inclusion), [Influence](/principles/influence) and [Peace of mind](/principles/peace-of-mind). The values are not new. The UN wrote them down in 1948. We turned them into user stories, so that they get built and not just talked about.
 
 ## Why do we need this?
 

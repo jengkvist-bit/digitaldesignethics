@@ -1,11 +1,11 @@
 ---
 sidtitel: "Digital Design Ethics: 10 ethical design principles as user stories"
-beskrivning: "10 ethical design principles for digital products and services, written as user stories and based on the UN Declaration of Human Rights. Free to use."
+beskrivning: "It's time to set the same ethical standards for the Digital as for the physical world. 10 ethical design principles, written as user stories. Free to use."
 ---
 
 # 10 universal principles for ethics in digital design
 
-Digital design ethics is about making sure that apps, websites and other digital services respect the rights, safety and wellbeing of the people who use them. These 10 ethical design principles translate the UN Universal Declaration of Human Rights into user stories that any design team can add to its requirements. Read more about [what ethics in digital design means](/what-is-this#what-is-ethics-in-digital-design).
+Digital design ethics is about making sure that apps, websites and other digital services respect the rights, safety and wellbeing of the people who use them. These 10 ethical design principles translate the UN Universal Declaration of Human Rights into user stories that any design team can add to its requirements. [This is where we stand on ethics in digital design](/what-is-this#what-is-ethics-in-digital-design).
 
 Society has since long reached a point where digital life affects everyday human life in a very real way. Our interaction with the Digital has as much impact on us as any physical or social phenomena. It’s time to set the same ethical standards for the Digital, as we have for the physical aspects of life and society.
 
